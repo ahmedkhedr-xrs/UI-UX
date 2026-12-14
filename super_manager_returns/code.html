@@ -1,0 +1,166 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Super Manager · Returns — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between border-r border-navy-2" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-3 p-space-4">
+      <div class="flex flex-col gap-space-3 pb-space-3 border-b border-navy-2">
+        <div class="flex items-center gap-space-2"><div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div><span class="text-card-title text-surface">ElectroMart</span></div>
+        <button type="button" class="h-9 px-space-3 rounded-control bg-navy-2 hover:bg-primary-hover text-surface text-caption flex items-center justify-between"><span>All branches (4)</span><span class="material-symbols-outlined text-[16px]">expand_more</span></button>
+      </div>
+      <nav class="flex flex-col gap-space-3" aria-label="Primary">
+        <div class="flex flex-col gap-space-1"><div class="px-space-2 text-table-header uppercase text-sidebar-text">Overview</div><a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">home</span><span>Home</span></a></div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Sales</div>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">receipt_long</span><span>Orders</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">group</span><span>Customers</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">local_shipping</span><span>Shipping</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control bg-navy-2 text-surface text-body-strong flex items-center gap-space-3 border-l-[3px] border-primary"><span class="material-symbols-outlined">assignment_return</span><span>Returns</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Catalog and Stock</div>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">inventory_2</span><span>Products</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">warehouse</span><span>Inventory</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">storefront</span><span>Suppliers</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1"><div class="px-space-2 text-table-header uppercase text-sidebar-text">Organization</div><a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">badge</span><span>Employees</span></a></div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Insights</div>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">dashboard</span><span>My pages</span></a>
+          <a href="#" class="h-8 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">fact_check</span><span>Audit log</span></a>
+        </div>
+      </nav>
+    </div>
+    <div class="p-space-4 border-t border-navy-2 flex items-center gap-space-3">
+      <div class="w-9 h-9 rounded-full bg-navy-2 text-surface text-caption font-semibold flex items-center justify-center shrink-0">MS</div>
+      <div class="min-w-0 flex flex-col gap-0.5"><div class="text-caption font-medium text-surface truncate">Mahmoud Sayed</div><div class="flex items-center gap-space-1"><span class="h-5 px-1.5 rounded-full bg-ai-soft text-ai text-chip inline-flex items-center">Super Manager</span></div></div>
+    </div>
+  </aside>
+
+  <div class="flex-1 min-w-0 flex flex-col">
+    <header class="h-14 bg-surface border-b border-border px-space-6 flex items-center justify-between shrink-0">
+      <div class="text-body-strong text-ink">Sales / Returns</div>
+      <span class="h-6 px-space-3 rounded-full bg-ai-soft text-ai text-caption inline-flex items-center">All branches (4) · Read-only + Approvals</span>
+    </header>
+
+    <main class="p-space-6 flex flex-col gap-space-4">
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="text-page-title text-ink">Returns &amp; Refunds</h1>
+          <p class="text-body text-muted">Approve customer refund requests across Cairo, Giza, Beni Suef, and Minya.</p>
+        </div>
+        <span class="h-7 px-space-3 rounded-control bg-surface-2 text-ink-2 text-caption inline-flex items-center">Read-only + Approvals</span>
+      </div>
+
+      <div class="bg-surface border border-border rounded-card overflow-hidden">
+        <table class="w-full border-collapse text-left">
+          <thead class="bg-bg border-b border-border"><tr class="h-9"><th class="px-space-3 text-table-header uppercase text-muted">Return #</th><th class="px-space-3 text-table-header uppercase text-muted">Order</th><th class="px-space-3 text-table-header uppercase text-muted">Customer</th><th class="px-space-3 text-table-header uppercase text-muted">Branch</th><th class="px-space-3 text-table-header uppercase text-muted">Reason</th><th class="px-space-3 text-table-header uppercase text-muted text-right">Refund (EGP)</th><th class="px-space-3 text-table-header uppercase text-muted">Status</th><th class="px-space-3 text-table-header uppercase text-muted text-right">Actions</th></tr></thead>
+          <tbody class="divide-y divide-border text-table">
+            <tr class="h-11"><td class="px-space-3 font-mono text-mono text-primary-hover">RET-308</td><td class="px-space-3 font-mono text-mono">ORD-2019</td><td class="px-space-3 font-medium">Youssef Adel</td><td class="px-space-3">Minya</td><td class="px-space-3">Defective speaker</td><td class="px-space-3 text-right tabular-nums">EGP 5,950</td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Requested</span></td><td class="px-space-3 text-right"><button type="button" class="h-7 px-space-2 rounded-control bg-success-soft text-success text-caption font-medium">Approve refund</button></td></tr>
+            <tr class="h-11"><td class="px-space-3 font-mono text-mono text-primary-hover">RET-301</td><td class="px-space-3 font-mono text-mono">ORD-1990</td><td class="px-space-3 font-medium">Khaled Mansour</td><td class="px-space-3">Cairo</td><td class="px-space-3">Unopened return</td><td class="px-space-3 text-right tabular-nums">EGP 18,999 <span class="ml-1 h-5 px-1.5 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Refunded</span></td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td><td class="px-space-3 text-right text-primary-hover text-caption font-medium">View</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

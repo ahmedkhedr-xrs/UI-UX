@@ -1,0 +1,438 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee · Home — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <!-- Left Sidebar (248px, Employee: only enabled pages) -->
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between border-r border-navy-2" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-4 p-space-4">
+      <!-- Brand + Locked Branch Switcher -->
+      <div class="flex flex-col gap-space-3 pb-space-3 border-b border-navy-2">
+        <div class="flex items-center gap-space-2">
+          <div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div>
+          <span class="text-card-title text-surface" data-design-text-token="card-title">ElectroMart</span>
+        </div>
+        <button type="button" disabled class="h-9 px-space-3 rounded-control bg-navy-2 border border-navy-2 text-sidebar-text text-caption flex items-center justify-between cursor-not-allowed">
+          <span class="truncate" data-design-text-token="caption">Beni Suef</span>
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+        </button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="flex flex-col gap-space-4" aria-label="Primary">
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text" data-design-text-token="table-header">Overview</div>
+          <a href="#" class="h-9 px-space-3 rounded-control bg-navy-2 text-surface text-body-strong flex items-center gap-space-3 border-l-[3px] border-primary">
+            <span class="material-symbols-outlined" aria-hidden="true">home</span>
+            <span data-design-text-token="body-strong">Home</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text" data-design-text-token="table-header">Sales</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">receipt_long</span>
+            <span data-design-text-token="body">Orders</span>
+          </a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">group</span>
+            <span data-design-text-token="body">Customers</span>
+          </a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">local_shipping</span>
+            <span data-design-text-token="body">Shipping</span>
+          </a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">assignment_return</span>
+            <span data-design-text-token="body">Returns</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text" data-design-text-token="table-header">Catalog and Stock</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">inventory_2</span>
+            <span data-design-text-token="body">Products</span>
+          </a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3">
+            <span class="material-symbols-outlined" aria-hidden="true">warehouse</span>
+            <span data-design-text-token="body">Inventory</span>
+          </a>
+        </div>
+      </nav>
+    </div>
+
+    <!-- Bottom User Card -->
+    <div class="p-space-4 border-t border-navy-2 flex items-center gap-space-3">
+      <div class="w-9 h-9 rounded-full bg-navy-2 text-surface text-caption font-semibold flex items-center justify-center shrink-0">AH</div>
+      <div class="min-w-0 flex flex-col gap-0.5">
+        <div class="text-caption font-medium text-surface truncate" data-design-text-token="caption">Ali Hamdy</div>
+        <div class="flex items-center gap-space-1">
+          <span class="h-[18px] px-1.5 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center" data-design-text-token="chip">Employee</span>
+          <span class="text-chip text-sidebar-text truncate" data-design-text-token="chip">Beni Suef</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Column -->
+  <div class="flex-1 min-w-0 flex flex-col">
+    <!-- Top Bar 56px -->
+    <header class="h-14 bg-surface border-b border-border px-space-6 flex items-center justify-between shrink-0">
+      <div class="text-body-strong text-ink" data-design-text-token="body-strong">Overview / Home</div>
+      <div class="flex items-center gap-space-3">
+        <div class="relative w-64">
+          <span class="material-symbols-outlined text-muted absolute left-space-3 top-2 text-[16px]" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search orders, SKUs..." class="w-full h-9 pl-9 pr-12 rounded-control border border-border bg-bg text-caption text-ink placeholder:text-faint">
+          <span class="font-mono text-chip text-muted absolute right-space-2 top-2.5 bg-surface border border-border px-1 rounded">Ctrl K</span>
+        </div>
+        <span class="h-6 px-space-3 rounded-full bg-surface-2 border border-border text-ink-2 text-caption inline-flex items-center gap-space-1" data-design-text-token="caption">
+          <span class="material-symbols-outlined text-[14px] text-muted" aria-hidden="true">store</span>
+          Beni Suef
+        </span>
+        <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-control border border-border bg-surface hover:bg-surface-2 flex items-center justify-center text-ink-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications</span>
+          <span class="w-2 h-2 rounded-full bg-danger absolute top-2 right-2"></span>
+        </button>
+        <div class="w-8 h-8 rounded-full bg-surface-2 border border-border text-ink-2 text-caption font-semibold flex items-center justify-center">AH</div>
+      </div>
+    </header>
+
+    <!-- Content -->
+    <main class="p-space-6 flex flex-col gap-space-4">
+      <!-- Greeting + Controls -->
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="text-page-title text-ink" data-design-text-token="page-title">Good afternoon, Ali</h1>
+          <p class="text-caption text-muted" data-design-text-token="caption">30 Nov 2026 · Beni Suef branch performance</p>
+        </div>
+        <div class="flex items-center gap-space-2">
+          <select aria-label="Date range" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink">
+            <option>Last 30 days</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Single-branch scope banner -->
+      <div class="rounded-control bg-info-soft border border-border px-space-4 py-space-2 flex items-center gap-space-2 text-body text-info">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">info</span>
+        <span data-design-text-token="body">You are viewing Beni Suef data only. Cost prices, margins, and other branches are restricted by your role.</span>
+      </div>
+
+      <!-- 5 KPI Cards -->
+      <section class="grid grid-cols-5 gap-space-4">
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-1">
+          <div class="flex items-center justify-between">
+            <span class="text-caption text-muted" data-design-text-token="caption">Revenue</span>
+            <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">+9.2%</span>
+          </div>
+          <div class="text-kpi-value text-ink tabular-nums" data-design-text-token="kpi-value">EGP 1.18M</div>
+          <span class="text-caption text-muted" data-design-text-token="caption">Last 30 days</span>
+        </article>
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-1">
+          <div class="flex items-center justify-between">
+            <span class="text-caption text-muted" data-design-text-token="caption">Orders</span>
+            <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">+6.4%</span>
+          </div>
+          <div class="text-kpi-value text-ink tabular-nums" data-design-text-token="kpi-value">612</div>
+          <span class="text-caption text-muted" data-design-text-token="caption">In-store &amp; online</span>
+        </article>
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-1">
+          <div class="flex items-center justify-between">
+            <span class="text-caption text-muted" data-design-text-token="caption">Average order value</span>
+            <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">+2.1%</span>
+          </div>
+          <div class="text-kpi-value text-ink tabular-nums" data-design-text-token="kpi-value">EGP 1,928</div>
+          <span class="text-caption text-muted" data-design-text-token="caption">Beni Suef avg</span>
+        </article>
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-1">
+          <div class="flex items-center justify-between">
+            <span class="text-caption text-muted" data-design-text-token="caption">New customers</span>
+            <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">+4.8%</span>
+          </div>
+          <div class="text-kpi-value text-ink tabular-nums" data-design-text-token="kpi-value">41 / wk</div>
+          <span class="text-caption text-muted" data-design-text-token="caption">Weekly average</span>
+        </article>
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-1">
+          <div class="flex items-center justify-between">
+            <span class="text-caption text-muted" data-design-text-token="caption">Low-stock items</span>
+            <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Attention</span>
+          </div>
+          <div class="text-kpi-value text-ink tabular-nums" data-design-text-token="kpi-value">6</div>
+          <span class="text-caption text-muted" data-design-text-token="caption">Below reorder point</span>
+        </article>
+      </section>
+
+      <!-- Row 2: Revenue trend (2/3) + Channel split (1/3) -->
+      <section class="grid grid-cols-3 gap-space-4">
+        <article class="col-span-2 bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-card-title text-ink" data-design-text-token="card-title">Revenue trend (Last 30 days)</h2>
+            <span class="text-caption text-muted" data-design-text-token="caption">Daily EGP · Beni Suef</span>
+          </div>
+          <svg viewBox="0 0 680 170" class="w-full h-[170px]" role="img" aria-label="Revenue trend area chart">
+            <line x1="40" y1="20" x2="660" y2="20" stroke="#DDE3EA" stroke-width="1"></line>
+            <line x1="40" y1="65" x2="660" y2="65" stroke="#DDE3EA" stroke-width="1"></line>
+            <line x1="40" y1="110" x2="660" y2="110" stroke="#DDE3EA" stroke-width="1"></line>
+            <line x1="40" y1="145" x2="660" y2="145" stroke="#DDE3EA" stroke-width="1"></line>
+            <text x="8" y="24" fill="#657383" font-size="11">60k</text>
+            <text x="8" y="69" fill="#657383" font-size="11">40k</text>
+            <text x="8" y="114" fill="#657383" font-size="11">20k</text>
+            <text x="16" y="149" fill="#657383" font-size="11">0</text>
+            <polygon points="40,145 40,102 100,90 160,96 220,74 280,82 340,60 400,68 460,48 520,56 580,38 660,44 660,145" fill="#E3F4F7"></polygon>
+            <polyline fill="none" stroke="#0E8FA3" stroke-width="2" points="40,102 100,90 160,96 220,74 280,82 340,60 400,68 460,48 520,56 580,38 660,44"></polyline>
+            <circle cx="580" cy="38" r="4" fill="#0E8FA3"></circle>
+            <rect x="515" y="10" width="130" height="22" rx="4" fill="#0B2545"></rect>
+            <text x="524" y="25" fill="#FFFFFF" font-size="11">28 Nov: EGP 61,800</text>
+            <text x="40" y="164" fill="#657383" font-size="11">1 Nov</text>
+            <text x="330" y="164" fill="#657383" font-size="11">15 Nov</text>
+            <text x="620" y="164" fill="#657383" font-size="11">30 Nov</text>
+          </svg>
+        </article>
+
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-3">
+          <h2 class="text-card-title text-ink" data-design-text-token="card-title">Channel split</h2>
+          <div class="flex items-center gap-space-5 my-auto">
+            <svg viewBox="0 0 120 120" class="w-28 h-28 shrink-0" role="img" aria-label="In-store 64% Online 36%">
+              <circle cx="60" cy="60" r="44" fill="none" stroke="#1F5FBF" stroke-width="16"></circle>
+              <circle cx="60" cy="60" r="44" fill="none" stroke="#0E8FA3" stroke-width="16" stroke-dasharray="177 276" transform="rotate(-90 60 60)"></circle>
+              <text x="60" y="64" text-anchor="middle" fill="#1B2430" font-size="13" font-weight="600">612</text>
+            </svg>
+            <div class="flex flex-col gap-space-3 text-body">
+              <div class="flex items-center gap-space-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-primary shrink-0"></span>
+                <div>
+                  <div class="text-body-strong text-ink">In-store · 64%</div>
+                  <div class="text-caption text-muted tabular-nums">EGP 755,200</div>
+                </div>
+              </div>
+              <div class="flex items-center gap-space-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-info shrink-0"></span>
+                <div>
+                  <div class="text-body-strong text-ink">Online · 36%</div>
+                  <div class="text-caption text-muted tabular-nums">EGP 424,800</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Row 3: Top products + Sales by hour (single-branch rule) -->
+      <section class="grid grid-cols-2 gap-space-4">
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-3">
+          <h2 class="text-card-title text-ink" data-design-text-token="card-title">Top products (Beni Suef)</h2>
+          <div class="flex flex-col gap-space-2 text-table">
+            <div class="flex items-center gap-space-3"><span class="w-40 truncate text-ink">iPhone 15 128GB</span><div class="flex-1 h-2.5 bg-surface-2 rounded-full overflow-hidden"><div class="h-2.5 bg-primary w-[88%]"></div></div><span class="w-24 text-right tabular-nums text-ink-2">EGP 461,989</span></div>
+            <div class="flex items-center gap-space-3"><span class="w-40 truncate text-ink">Samsung Galaxy S24</span><div class="flex-1 h-2.5 bg-surface-2 rounded-full overflow-hidden"><div class="h-2.5 bg-primary w-[62%]"></div></div><span class="w-24 text-right tabular-nums text-ink-2">EGP 255,500</span></div>
+            <div class="flex items-center gap-space-3"><span class="w-40 truncate text-ink">Samsung 55&#34; QLED TV</span><div class="flex-1 h-2.5 bg-surface-2 rounded-full overflow-hidden"><div class="h-2.5 bg-primary w-[48%]"></div></div><span class="w-24 text-right tabular-nums text-ink-2">EGP 173,400</span></div>
+            <div class="flex items-center gap-space-3"><span class="w-40 truncate text-ink">HP Omen 16</span><div class="flex-1 h-2.5 bg-surface-2 rounded-full overflow-hidden"><div class="h-2.5 bg-primary w-[36%]"></div></div><span class="w-24 text-right tabular-nums text-ink-2">EGP 156,000</span></div>
+          </div>
+        </article>
+
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-3">
+          <div class="flex items-center justify-between">
+            <h2 class="text-card-title text-ink" data-design-text-token="card-title">Sales by hour</h2>
+            <span class="text-caption text-muted" data-design-text-token="caption">Peak: 18:00–20:00</span>
+          </div>
+          <svg viewBox="0 0 480 120" class="w-full h-[120px]" role="img" aria-label="Sales by hour bar chart">
+            <rect x="20" y="75" width="32" height="28" rx="3" fill="#DDE3EA"></rect>
+            <rect x="70" y="62" width="32" height="41" rx="3" fill="#DDE3EA"></rect>
+            <rect x="120" y="50" width="32" height="53" rx="3" fill="#DDE3EA"></rect>
+            <rect x="170" y="56" width="32" height="47" rx="3" fill="#DDE3EA"></rect>
+            <rect x="220" y="38" width="32" height="65" rx="3" fill="#0E8FA3"></rect>
+            <rect x="270" y="20" width="32" height="83" rx="3" fill="#0E8FA3"></rect>
+            <rect x="320" y="26" width="32" height="77" rx="3" fill="#0E8FA3"></rect>
+            <rect x="370" y="48" width="32" height="55" rx="3" fill="#DDE3EA"></rect>
+            <rect x="420" y="68" width="32" height="35" rx="3" fill="#DDE3EA"></rect>
+            <text x="24" y="116" fill="#657383" font-size="11">10:00</text>
+            <text x="124" y="116" fill="#657383" font-size="11">14:00</text>
+            <text x="274" y="116" fill="#657383" font-size="11">18:00</text>
+            <text x="424" y="116" fill="#657383" font-size="11">22:00</text>
+          </svg>
+        </article>
+      </section>
+
+      <!-- Row 4: Needs attention + Recent orders -->
+      <section class="grid grid-cols-3 gap-space-4">
+        <article class="bg-surface border border-border rounded-card p-space-4 flex flex-col gap-space-3">
+          <h2 class="text-card-title text-ink" data-design-text-token="card-title">Needs attention</h2>
+          <div class="flex flex-col divide-y divide-border text-table">
+            <div class="py-space-2 flex items-center justify-between">
+              <span class="text-ink">AirPods Pro 2 (AP-PRO2)</span>
+              <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-danger-soft text-danger text-chip inline-flex items-center">Out of stock</span>
+            </div>
+            <div class="py-space-2 flex items-center justify-between">
+              <span class="text-ink">Lenovo IdeaPad 15 (LP-X15)</span>
+              <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Low stock · 2</span>
+            </div>
+            <div class="py-space-2 flex items-center justify-between">
+              <span class="text-ink">SHP-897 · Aramex delivery</span>
+              <span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-danger-soft text-danger text-chip inline-flex items-center">Failed</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="col-span-2 bg-surface border border-border rounded-card overflow-hidden">
+          <div class="px-space-4 py-space-3 border-b border-border flex items-center justify-between">
+            <h2 class="text-card-title text-ink" data-design-text-token="card-title">Recent orders (Beni Suef)</h2>
+            <a href="#" class="text-caption font-medium text-primary-hover hover:underline">View all orders</a>
+          </div>
+          <table class="w-full border-collapse text-left">
+            <thead class="bg-bg border-b border-border">
+              <tr class="h-9">
+                <th class="px-space-3 text-table-header uppercase text-muted">Order</th>
+                <th class="px-space-3 text-table-header uppercase text-muted">Customer</th>
+                <th class="px-space-3 text-table-header uppercase text-muted">Channel</th>
+                <th class="px-space-3 text-table-header uppercase text-muted text-right">Total (EGP)</th>
+                <th class="px-space-3 text-table-header uppercase text-muted">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-border text-table">
+              <tr class="h-11 hover:bg-surface-2">
+                <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2041</td>
+                <td class="px-space-3 text-ink">Mona Gamal</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+                <td class="px-space-3 text-right tabular-nums">EGP 32,500</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              </tr>
+              <tr class="h-11 hover:bg-surface-2">
+                <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2040</td>
+                <td class="px-space-3 text-ink">Hossam Adel</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+                <td class="px-space-3 text-right tabular-nums">EGP 8,990</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Shipped</span></td>
+              </tr>
+              <tr class="h-11 hover:bg-surface-2">
+                <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2039</td>
+                <td class="px-space-3 text-ink">Karim Fouad</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+                <td class="px-space-3 text-right tabular-nums">EGP 1,450</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              </tr>
+              <tr class="h-11 hover:bg-surface-2">
+                <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2038</td>
+                <td class="px-space-3 text-ink">Reem Salah</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+                <td class="px-space-3 text-right tabular-nums">EGP 15,200</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Pending</span></td>
+              </tr>
+              <tr class="h-11 hover:bg-surface-2">
+                <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2037</td>
+                <td class="px-space-3 text-ink">Omar Nagy</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+                <td class="px-space-3 text-right tabular-nums">EGP 22,999</td>
+                <td class="px-space-3"><span class="h-6 whitespace-nowrap shrink-0 px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <!-- Floating Ask AI Button -->
+  <button type="button" class="fixed bottom-space-6 right-space-6 h-10 px-space-4 rounded-full bg-ai hover:bg-navy text-surface text-body-strong inline-flex items-center gap-space-2 shadow-lg">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+    <span data-design-text-token="body-strong">Ask AI</span>
+  </button>
+
+
+</body></html>

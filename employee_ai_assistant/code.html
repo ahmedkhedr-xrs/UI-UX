@@ -1,0 +1,206 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee · AI assistant — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <!-- Background App Shell (dimmed under 35% ink scrim) -->
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between p-space-4" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-3">
+      <div class="flex items-center gap-space-2">
+        <div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div>
+        <span class="text-card-title text-surface">ElectroMart</span>
+      </div>
+      <div class="h-9 px-space-3 rounded-control bg-navy-2 text-sidebar-text text-caption flex items-center justify-between">
+        <span>Beni Suef</span>
+        <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+      </div>
+    </div>
+    <div class="text-caption text-sidebar-text">Ali Hamdy · Employee</div>
+  </aside>
+
+  <div class="flex-1 min-w-0 bg-bg p-space-6">
+    <h1 class="text-page-title text-ink">Good afternoon, Ali</h1>
+    <p class="text-caption text-ink">30 Nov 2026 · Beni Suef branch performance</p>
+  </div>
+
+  <!-- 35% Ink Scrim -->
+  <div class="fixed inset-0 bg-ink/35 z-10"></div>
+
+  <!-- 480px Right AI Drawer -->
+  <section aria-label="AI assistant" class="fixed top-0 right-0 bottom-0 w-[480px] bg-surface border-l border-border z-20 flex flex-col justify-between shadow-2xl">
+    <!-- Drawer Header -->
+    <header class="px-space-5 py-space-4 border-b border-border flex items-center justify-between">
+      <div class="flex items-center gap-space-3">
+        <div class="w-8 h-8 rounded-control bg-ai-soft text-ai flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+        </div>
+        <div>
+          <h2 class="text-card-title text-ink">AI assistant</h2>
+          <p class="text-caption text-muted">Answering as Ali Hamdy · Employee (Beni Suef)</p>
+        </div>
+      </div>
+      <button type="button" aria-label="Close AI drawer" class="w-8 h-8 rounded-control hover:bg-surface-2 text-muted flex items-center justify-center">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+      </button>
+    </header>
+
+    <!-- Role Banner -->
+    <div class="px-space-5 py-space-2 bg-ai-soft border-b border-border flex items-center justify-between text-caption text-ai">
+      <span>Read-only Q&amp;A · Scoped to your enabled pages</span>
+      <span class="h-[20px] px-space-2 rounded-full bg-surface text-ai text-chip inline-flex items-center">Beni Suef</span>
+    </div>
+
+    <!-- Conversation -->
+    <div class="flex-1 overflow-y-auto p-space-5 flex flex-col gap-space-4">
+      <!-- Q1 -->
+      <div class="self-end max-w-[85%] rounded-card bg-navy text-surface px-space-4 py-space-2 text-body">
+        How many iPhone 15 units did we sell in the last 30 days?
+      </div>
+      <div class="self-start max-w-[92%] rounded-card bg-bg border border-border p-space-4 flex flex-col gap-space-2">
+        <p class="text-body text-ink">In <strong>Beni Suef</strong> in the last 30 days, you sold <strong>11 units</strong> of iPhone 15 128GB (<span class="font-mono text-mono">IP15-128</span>) for a total of <strong class="tabular-nums">EGP 461,989</strong>.</p>
+        <div class="flex items-center gap-space-2">
+          <span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-ai-soft text-ai text-chip inline-flex items-center">Source: Orders · Beni Suef</span>
+        </div>
+      </div>
+
+      <!-- Q2 Blocked: Outside branch -->
+      <div class="self-end max-w-[85%] rounded-card bg-navy text-surface px-space-4 py-space-2 text-body">
+        How does that compare to Cairo?
+      </div>
+      <div class="self-start max-w-[92%] rounded-card bg-danger-soft border border-border p-space-4 flex flex-col gap-space-2">
+        <div class="flex items-center justify-between">
+          <span class="text-body-strong text-danger flex items-center gap-space-1">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span>
+            Access restricted
+          </span>
+          <span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface text-danger text-chip inline-flex items-center">Outside your branch</span>
+        </div>
+        <p class="text-caption text-ink-2">Your account is scoped to Beni Suef only. Cairo sales data cannot be accessed.</p>
+      </div>
+
+      <!-- Q3 Blocked: Suppliers not enabled -->
+      <div class="self-end max-w-[85%] rounded-card bg-navy text-surface px-space-4 py-space-2 text-body">
+        Which suppliers do we buy iPhones from?
+      </div>
+      <div class="self-start max-w-[92%] rounded-card bg-danger-soft border border-border p-space-4 flex flex-col gap-space-2">
+        <div class="flex items-center justify-between">
+          <span class="text-body-strong text-danger flex items-center gap-space-1">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">block</span>
+            Page not enabled
+          </span>
+          <span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface text-danger text-chip inline-flex items-center">No Suppliers access</span>
+        </div>
+        <p class="text-caption text-ink-2">Suppliers is not enabled for your account. Ask your Admin if you need access.</p>
+      </div>
+    </div>
+
+    <!-- Input Footer -->
+    <footer class="p-space-4 border-t border-border bg-surface flex flex-col gap-space-2">
+      <div class="flex items-center gap-space-2">
+        <input type="text" placeholder="Ask about Beni Suef orders, products, or stock..." class="flex-1 h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink placeholder:text-faint">
+        <button type="button" aria-label="Send message" class="w-9 h-9 rounded-control bg-ai hover:bg-navy text-surface flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+        </button>
+      </div>
+    </footer>
+  </section>
+
+
+</body></html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee · New order — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between border-r border-navy-2" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-4 p-space-4">
+      <div class="flex flex-col gap-space-3 pb-space-3 border-b border-navy-2">
+        <div class="flex items-center gap-space-2"><div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div><span class="text-card-title text-surface">ElectroMart</span></div>
+        <button type="button" disabled class="h-9 px-space-3 rounded-control bg-navy-2 text-sidebar-text text-caption flex items-center justify-between cursor-not-allowed"><span>Beni Suef</span><span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span></button>
+      </div>
+      <nav class="flex flex-col gap-space-4" aria-label="Primary">
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Overview</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">home</span><span>Home</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Sales</div>
+          <a href="#" class="h-9 px-space-3 rounded-control bg-navy-2 text-surface text-body-strong flex items-center gap-space-3 border-l-[3px] border-primary"><span class="material-symbols-outlined" aria-hidden="true">receipt_long</span><span>Orders</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">group</span><span>Customers</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">local_shipping</span><span>Shipping</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">assignment_return</span><span>Returns</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Catalog and Stock</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">inventory_2</span><span>Products</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">warehouse</span><span>Inventory</span></a>
+        </div>
+      </nav>
+    </div>
+    <div class="p-space-4 border-t border-navy-2 flex items-center gap-space-3">
+      <div class="w-9 h-9 rounded-full bg-navy-2 text-surface text-caption font-semibold flex items-center justify-center shrink-0">AH</div>
+      <div class="min-w-0 flex flex-col gap-0.5">
+        <div class="text-caption font-medium text-surface truncate">Ali Hamdy</div>
+        <div class="flex items-center gap-space-1"><span class="h-5 px-1.5 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">Employee</span><span class="text-chip text-sidebar-text truncate">Beni Suef</span></div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="flex-1 min-w-0 flex flex-col">
+    <header class="h-14 bg-surface border-b border-border px-space-6 flex items-center justify-between shrink-0">
+      <div class="text-body-strong text-ink">Sales / Orders / New order</div>
+      <span class="h-6 px-space-3 rounded-full bg-surface-2 border border-border text-ink-2 text-caption inline-flex items-center">Beni Suef</span>
+    </header>
+
+    <main class="p-space-6 flex flex-col gap-space-4">
+      <div>
+        <h1 class="text-page-title text-ink">New order</h1>
+        <p class="text-body text-muted">Create an in-store or online order for Beni Suef branch.</p>
+      </div>
+
+      <section class="grid grid-cols-3 gap-space-4 items-start">
+        <!-- Left Form -->
+        <div class="col-span-2 bg-surface border border-border rounded-card p-space-5 flex flex-col gap-space-5">
+          <div class="grid grid-cols-2 gap-space-4">
+            <div class="flex flex-col gap-space-1">
+              <div class="flex items-center justify-between">
+                <label class="text-caption font-medium text-ink-2">Customer</label>
+                <a href="#" class="text-caption font-medium text-primary-hover hover:underline">+ Add new customer</a>
+              </div>
+              <select class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink">
+                <option>Mona Gamal (0100 245 8812)</option>
+                <option>Hossam Adel (0111 902 3345)</option>
+              </select>
+            </div>
+
+            <div class="flex flex-col gap-space-1">
+              <label class="text-caption font-medium text-ink-2">Branch</label>
+              <div class="h-9 px-space-3 rounded-control border border-border bg-surface-2 text-ink-2 text-body flex items-center justify-between">
+                <span>Beni Suef</span>
+                <span class="material-symbols-outlined text-[16px] text-muted" aria-hidden="true">lock</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-space-1">
+            <span class="text-caption font-medium text-ink-2">Channel</span>
+            <div class="inline-flex p-1 rounded-control bg-surface-2 border border-border w-fit">
+              <button type="button" class="h-7 px-space-4 rounded bg-surface text-ink text-caption font-medium border border-border">In-store</button>
+              <button type="button" class="h-7 px-space-4 rounded text-ink-2 text-caption">Online</button>
+            </div>
+          </div>
+
+          <!-- Items Table -->
+          <div class="flex flex-col gap-space-2">
+            <div class="flex items-center justify-between">
+              <span class="text-card-title text-ink">Items</span>
+              <input type="search" placeholder="Search product or SKU..." class="h-9 w-64 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink placeholder:text-faint">
+            </div>
+            <div class="border border-border rounded-card overflow-hidden">
+              <table class="w-full border-collapse text-left">
+                <thead class="bg-bg border-b border-border">
+                  <tr class="h-9">
+                    <th class="px-space-3 text-table-header uppercase text-muted">Product</th>
+                    <th class="px-space-3 text-table-header uppercase text-muted text-right">Stock</th>
+                    <th class="px-space-3 text-table-header uppercase text-muted text-right">Qty</th>
+                    <th class="px-space-3 text-table-header uppercase text-muted text-right">Unit price</th>
+                    <th class="px-space-3 text-table-header uppercase text-muted text-right">Line total</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-border text-table">
+                  <tr class="h-11">
+                    <td class="px-space-3 text-ink">iPhone 15 128GB <span class="font-mono text-mono text-muted ml-1">IP15-128</span></td>
+                    <td class="px-space-3 text-right text-muted tabular-nums">14</td>
+                    <td class="px-space-3 text-right"><input type="number" value="1" class="w-16 h-7 px-space-2 rounded border border-border-strong text-right tabular-nums text-table"></td>
+                    <td class="px-space-3 text-right tabular-nums">EGP 41,999</td>
+                    <td class="px-space-3 text-right tabular-nums font-medium">EGP 41,999</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-space-4">
+            <label class="flex flex-col gap-space-1">
+              <span class="text-caption font-medium text-ink-2">Discount (EGP)</span>
+              <input type="number" value="0" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink tabular-nums">
+            </label>
+            <label class="flex flex-col gap-space-1">
+              <span class="text-caption font-medium text-ink-2">Order notes</span>
+              <input type="text" placeholder="Optional delivery or payment note..." class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink placeholder:text-faint">
+            </label>
+          </div>
+        </div>
+
+        <!-- Sticky Summary -->
+        <aside class="bg-surface border border-border rounded-card p-space-5 flex flex-col gap-space-4">
+          <h2 class="text-card-title text-ink border-b border-border pb-space-3">Order summary</h2>
+          <div class="flex flex-col gap-space-2 text-body">
+            <div class="flex items-center justify-between"><span class="text-muted">Subtotal</span><span class="tabular-nums">EGP 41,999</span></div>
+            <div class="flex items-center justify-between"><span class="text-muted">Discount</span><span class="tabular-nums">EGP 0</span></div>
+            <div class="flex items-center justify-between pt-space-2 border-t border-border font-semibold"><span class="text-ink">Total</span><span class="tabular-nums text-ink">EGP 41,999</span></div>
+          </div>
+          <div class="flex flex-col gap-space-2 pt-space-2">
+            <button type="button" class="h-9 w-full px-space-4 rounded-control bg-primary-hover hover:bg-navy text-surface text-body-strong">Save order</button>
+            <button type="button" class="h-9 w-full px-space-4 rounded-control bg-surface border border-border-strong hover:bg-surface-2 text-ink text-body-strong">Cancel</button>
+          </div>
+        </aside>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

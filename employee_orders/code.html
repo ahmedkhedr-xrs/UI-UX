@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee · Orders — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between border-r border-navy-2" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-4 p-space-4">
+      <div class="flex flex-col gap-space-3 pb-space-3 border-b border-navy-2">
+        <div class="flex items-center gap-space-2">
+          <div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div>
+          <span class="text-card-title text-surface">ElectroMart</span>
+        </div>
+        <button type="button" disabled class="h-9 px-space-3 rounded-control bg-navy-2 text-sidebar-text text-caption flex items-center justify-between cursor-not-allowed">
+          <span>Beni Suef</span>
+          <span class="material-symbols-outlined text-[15px]" aria-hidden="true">lock</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-space-4" aria-label="Primary">
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Overview</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">home</span><span>Home</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Sales</div>
+          <a href="#" class="h-9 px-space-3 rounded-control bg-navy-2 text-surface text-body-strong flex items-center gap-space-3 border-l-[3px] border-primary"><span class="material-symbols-outlined" aria-hidden="true">receipt_long</span><span>Orders</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">group</span><span>Customers</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">local_shipping</span><span>Shipping</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">assignment_return</span><span>Returns</span></a>
+        </div>
+        <div class="flex flex-col gap-space-1">
+          <div class="px-space-2 text-table-header uppercase text-sidebar-text">Catalog and Stock</div>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">inventory_2</span><span>Products</span></a>
+          <a href="#" class="h-9 px-space-3 rounded-control hover:bg-navy-2 text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined" aria-hidden="true">warehouse</span><span>Inventory</span></a>
+        </div>
+      </nav>
+    </div>
+    <div class="p-space-4 border-t border-navy-2 flex items-center gap-space-3">
+      <div class="w-9 h-9 rounded-full bg-navy-2 text-surface text-caption font-semibold flex items-center justify-center shrink-0">AH</div>
+      <div class="min-w-0 flex flex-col gap-0.5">
+        <div class="text-caption font-medium text-surface truncate">Ali Hamdy</div>
+        <div class="flex items-center gap-space-1">
+          <span class="h-[18px] px-1.5 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">Employee</span>
+          <span class="text-chip text-sidebar-text truncate">Beni Suef</span>
+        </div>
+      </div>
+    </div>
+  </aside>
+
+  <div class="flex-1 min-w-0 flex flex-col">
+    <header class="h-14 bg-surface border-b border-border px-space-6 flex items-center justify-between shrink-0">
+      <div class="text-body-strong text-ink">Sales / Orders</div>
+      <div class="flex items-center gap-space-3">
+        <div class="relative w-64">
+          <span class="material-symbols-outlined text-muted absolute left-space-3 top-2 text-[16px]" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search orders, SKUs..." class="w-full h-9 pl-9 pr-12 rounded-control border border-border bg-bg text-caption text-ink placeholder:text-faint">
+          <span class="font-mono text-chip text-muted absolute right-space-2 top-2.5 bg-surface border border-border px-1 rounded">Ctrl K</span>
+        </div>
+        <span class="h-[26px] px-space-3 rounded-full bg-surface-2 border border-border text-ink-2 text-caption inline-flex items-center gap-space-1">Beni Suef</span>
+        <button type="button" aria-label="Notifications" class="relative w-9 h-9 rounded-control border border-border bg-surface flex items-center justify-center text-ink-2">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">notifications</span>
+          <span class="w-2 h-2 rounded-full bg-danger absolute top-2 right-2"></span>
+        </button>
+        <div class="w-8 h-8 rounded-full bg-surface-2 border border-border text-ink-2 text-caption font-semibold flex items-center justify-center">AH</div>
+      </div>
+    </header>
+
+    <main class="p-space-6 flex flex-col gap-space-4">
+      <!-- Page Header -->
+      <div class="flex items-center justify-between">
+        <div>
+          <h1 class="text-page-title text-ink" data-design-text-token="page-title">Orders</h1>
+          <p class="text-body text-muted" data-design-text-token="body">In-store and online orders for Beni Suef branch. Cancellations require Manager or Admin approval.</p>
+        </div>
+        <button type="button" class="h-9 px-space-4 rounded-control bg-primary-hover hover:bg-navy text-surface text-body-strong inline-flex items-center gap-space-2">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">add</span>
+          <span>New order</span>
+        </button>
+      </div>
+
+      <!-- Tabs -->
+      <div class="border-b border-border flex items-center gap-space-6 text-body">
+        <a href="#" class="pb-space-3 border-b-2 border-primary text-ink font-medium">All <span class="ml-1 text-caption text-muted tabular-nums">248</span></a>
+        <a href="#" class="pb-space-3 text-muted hover:text-ink">Pending <span class="ml-1 text-caption tabular-nums">14</span></a>
+        <a href="#" class="pb-space-3 text-muted hover:text-ink">Confirmed <span class="ml-1 text-caption tabular-nums">190</span></a>
+        <a href="#" class="pb-space-3 text-muted hover:text-ink">Shipped <span class="ml-1 text-caption tabular-nums">22</span></a>
+        <a href="#" class="pb-space-3 text-muted hover:text-ink">Completed <span class="ml-1 text-caption tabular-nums">14</span></a>
+        <a href="#" class="pb-space-3 text-muted hover:text-ink">Cancelled <span class="ml-1 text-caption tabular-nums">8</span></a>
+      </div>
+
+      <!-- Filter Bar (no Branch filter for single-branch Employee) -->
+      <div class="flex items-center gap-space-3">
+        <div class="relative flex-1 max-w-xs">
+          <span class="material-symbols-outlined text-muted absolute left-space-3 top-2.5 text-[16px]" aria-hidden="true">search</span>
+          <input type="search" placeholder="Search order ID or customer..." class="w-full h-9 pl-9 pr-space-3 rounded-control border border-border-strong bg-surface text-body text-ink placeholder:text-faint">
+        </div>
+        <select aria-label="Channel" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"><option>Channel: All</option></select>
+        <select aria-label="Payment" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"><option>Payment: All</option></select>
+        <select aria-label="Date range" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"><option>27 Nov – 30 Nov 2026</option></select>
+        <button type="button" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink-2">More filters</button>
+      </div>
+
+      <!-- Orders Table (No Branch column) -->
+      <div class="bg-surface border border-border rounded-card overflow-hidden">
+        <table class="w-full border-collapse text-left">
+          <thead class="bg-bg border-b border-border">
+            <tr class="h-9">
+              <th class="w-10 px-space-3"><input type="checkbox" aria-label="Select all" class="rounded border-border-strong"></th>
+              <th class="px-space-3 text-table-header uppercase text-muted">Order</th>
+              <th class="px-space-3 text-table-header uppercase text-muted">Customer</th>
+              <th class="px-space-3 text-table-header uppercase text-muted">Channel</th>
+              <th class="px-space-3 text-table-header uppercase text-muted text-right">Items</th>
+              <th class="px-space-3 text-table-header uppercase text-muted text-right">Total (EGP)</th>
+              <th class="px-space-3 text-table-header uppercase text-muted">Payment</th>
+              <th class="px-space-3 text-table-header uppercase text-muted">Status</th>
+              <th class="px-space-3 text-table-header uppercase text-muted text-right">Date</th>
+              <th class="w-10 px-space-3"></th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border text-table">
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2041" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2041</td>
+              <td class="px-space-3 text-ink">Mona Gamal</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+              <td class="px-space-3 text-right tabular-nums">1</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 32,500</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">30 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2040" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2040</td>
+              <td class="px-space-3 text-ink">Hossam Adel</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+              <td class="px-space-3 text-right tabular-nums">2</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 8,990</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Shipped</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">30 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2039" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2039</td>
+              <td class="px-space-3 text-ink">Karim Fouad</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+              <td class="px-space-3 text-right tabular-nums">1</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 1,450</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">29 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2038" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2038</td>
+              <td class="px-space-3 text-ink">Reem Salah</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+              <td class="px-space-3 text-right tabular-nums">1</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 15,200</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Unpaid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Pending</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">29 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2037" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2037</td>
+              <td class="px-space-3 text-ink">Omar Nagy</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+              <td class="px-space-3 text-right tabular-nums">2</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 22,999</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">29 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2036" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2036</td>
+              <td class="px-space-3 text-ink">Salma Yehia</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+              <td class="px-space-3 text-right tabular-nums">1</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 4,300</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-warning-soft text-warning text-chip inline-flex items-center">Cancellation requested</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">28 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2035" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2035</td>
+              <td class="px-space-3 text-ink">Youssef Tamer</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">In-store</span></td>
+              <td class="px-space-3 text-right tabular-nums">3</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 61,800</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">28 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+            <tr class="h-11 hover:bg-surface-2">
+              <td class="px-space-3"><input type="checkbox" aria-label="Select ORD-2034" class="rounded border-border-strong"></td>
+              <td class="px-space-3 font-mono text-mono text-primary-hover">ORD-2034</td>
+              <td class="px-space-3 text-ink">Nourhan Said</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Online</span></td>
+              <td class="px-space-3 text-right tabular-nums">1</td>
+              <td class="px-space-3 text-right tabular-nums">EGP 2,750</td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Paid</span></td>
+              <td class="px-space-3"><span class="h-6 whitespace-nowrap px-space-2 rounded-full bg-success-soft text-success text-chip inline-flex items-center">Completed</span></td>
+              <td class="px-space-3 text-right text-muted tabular-nums">27 Nov 2026</td>
+              <td class="px-space-3 text-muted"><span class="material-symbols-outlined text-[16px]">more_horiz</span></td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="h-11 px-space-4 border-t border-border bg-surface flex items-center justify-between text-caption text-muted">
+          <span>1–10 of 248</span>
+          <div class="flex items-center gap-space-2">
+            <button type="button" class="h-7 px-space-2 rounded-control border border-border bg-surface text-ink-2 text-caption">Previous</button>
+            <button type="button" class="h-7 px-space-2 rounded-control border border-border bg-surface text-ink-2 text-caption">Next</button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <button type="button" class="fixed bottom-space-6 right-space-6 h-10 px-space-4 rounded-full bg-ai hover:bg-navy text-surface text-body-strong inline-flex items-center gap-space-2 shadow-lg">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">auto_awesome</span>
+    <span>Ask AI</span>
+  </button>
+
+
+</body></html>

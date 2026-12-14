@@ -1,0 +1,152 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manager · AI assistant — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] p-space-4 flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="text-card-title text-surface">ElectroMart</div>
+    <div class="text-caption text-sidebar-text">Tarek Nabil · Manager</div>
+  </aside>
+  <div class="flex-1 min-w-0 bg-bg p-space-6">
+    <h1 class="text-page-title text-ink">Good afternoon, Tarek</h1>
+    <p class="text-caption text-ink">30 Nov 2026 · Beni Suef &amp; Minya</p>
+  </div>
+  <div class="fixed inset-0 bg-ink/35 z-10"></div>
+
+  <section aria-label="AI assistant" class="fixed top-0 right-0 bottom-0 w-[480px] bg-surface border-l border-border z-20 flex flex-col justify-between shadow-2xl">
+    <header class="px-space-5 py-space-4 border-b border-border flex items-center justify-between">
+      <div class="flex items-center gap-space-3">
+        <div class="w-8 h-8 rounded-control bg-ai-soft text-ai flex items-center justify-center"><span class="material-symbols-outlined">auto_awesome</span></div>
+        <div><h2 class="text-card-title text-ink">AI assistant</h2><p class="text-caption text-muted">Answering as Tarek Nabil · Manager (Beni Suef + Minya)</p></div>
+      </div>
+      <button type="button" aria-label="Close" class="w-8 h-8 rounded-control hover:bg-surface-2 text-muted flex items-center justify-center"><span class="material-symbols-outlined">close</span></button>
+    </header>
+
+    <div class="px-space-5 py-space-2 bg-ai-soft border-b border-border flex items-center justify-between text-caption text-ai">
+      <span>Analytics + Personal drafts (Only me)</span>
+      <span class="h-5 px-space-2 rounded-full bg-surface text-ai text-chip inline-flex items-center">2 branches</span>
+    </div>
+
+    <div class="flex-1 overflow-y-auto p-space-5 flex flex-col gap-space-4">
+      <div class="self-end max-w-[85%] rounded-card bg-navy text-surface px-space-4 py-space-2 text-body">Compare revenue by branch over the last 30 days</div>
+      <div class="self-start w-full rounded-card bg-bg border border-border p-space-4 flex flex-col gap-space-3">
+        <p class="text-body text-ink">Combined revenue across your two branches is <strong class="tabular-nums">EGP 1.92M</strong> over the last 30 days:</p>
+        <div class="bg-surface border border-border rounded-control p-space-3 flex flex-col gap-space-2 text-table">
+          <div class="flex justify-between"><span>Beni Suef</span><span class="tabular-nums font-semibold">EGP 1.18M (61.5%)</span></div>
+          <div class="flex justify-between"><span>Minya</span><span class="tabular-nums font-semibold">EGP 0.74M (38.5%)</span></div>
+        </div>
+        <button type="button" class="h-8 px-space-3 rounded-control bg-ai text-surface text-caption font-medium w-fit">Create a personal page from this</button>
+      </div>
+
+      <div class="self-end max-w-[85%] rounded-card bg-navy text-surface px-space-4 py-space-2 text-body">Make this a global page for Everyone</div>
+      <div class="self-start max-w-[92%] rounded-card bg-danger-soft border border-border p-space-4 flex flex-col gap-space-2">
+        <div class="flex items-center justify-between"><span class="text-body-strong text-danger flex items-center gap-space-1"><span class="material-symbols-outlined text-[16px]">block</span>Global pages restricted</span><span class="h-6 px-space-2 rounded-full bg-surface text-danger text-chip inline-flex items-center">Manager role</span></div>
+        <p class="text-caption text-ink-2">Managers can create personal (&#34;Only me&#34;) pages only. Global (&#34;Everyone&#34;) pages must be created and approved by Admins.</p>
+      </div>
+    </div>
+
+    <footer class="p-space-4 border-t border-border bg-surface flex items-center gap-space-2">
+      <input type="text" placeholder="Ask about Beni Suef or Minya..." class="flex-1 h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink">
+      <button type="button" aria-label="Send" class="w-9 h-9 rounded-control bg-ai text-surface flex items-center justify-center"><span class="material-symbols-outlined">send</span></button>
+    </footer>
+  </section>
+
+
+</body></html>

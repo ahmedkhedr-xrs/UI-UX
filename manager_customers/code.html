@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manager · Customers — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] flex flex-col justify-between border-r border-navy-2 p-space-4" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="flex flex-col gap-space-4">
+      <div class="flex items-center gap-space-2"><div class="w-7 h-7 rounded-control bg-primary-hover text-surface flex items-center justify-center font-bold text-caption">E</div><span class="text-card-title text-surface">ElectroMart</span></div>
+      <nav class="flex flex-col gap-space-1">
+        <a href="#" class="h-8 px-space-3 rounded-control text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">home</span><span>Home</span></a>
+        <a href="#" class="h-8 px-space-3 rounded-control text-sidebar-text text-body flex items-center gap-space-3"><span class="material-symbols-outlined">receipt_long</span><span>Orders</span></a>
+        <a href="#" class="h-8 px-space-3 rounded-control bg-navy-2 text-surface text-body-strong flex items-center gap-space-3 border-l-[3px] border-primary"><span class="material-symbols-outlined">group</span><span>Customers</span></a>
+      </nav>
+    </div>
+    <div class="pt-space-4 border-t border-navy-2 flex items-center gap-space-3">
+      <div class="w-9 h-9 rounded-full bg-navy-2 text-surface text-caption font-semibold flex items-center justify-center shrink-0">TN</div>
+      <div><div class="text-caption font-medium text-surface">Tarek Nabil</div><span class="h-5 px-1.5 rounded-full bg-info-soft text-info text-chip inline-flex items-center">Manager</span></div>
+    </div>
+  </aside>
+
+  <div class="flex-1 min-w-0 flex flex-col">
+    <header class="h-14 bg-surface border-b border-border px-space-6 flex items-center justify-between shrink-0">
+      <div class="text-body-strong text-ink">Sales / Customers</div>
+      <span class="h-6 px-space-3 rounded-full bg-info-soft text-info text-caption inline-flex items-center">Beni Suef + Minya</span>
+    </header>
+    <main class="p-space-6 flex flex-col gap-space-4">
+      <div>
+        <h1 class="text-page-title text-ink">Customers</h1>
+        <p class="text-body text-muted">Read-only customer directory across Beni Suef and Minya branches.</p>
+      </div>
+      <div class="bg-surface border border-border rounded-card overflow-hidden">
+        <table class="w-full border-collapse text-left">
+          <thead class="bg-bg border-b border-border"><tr class="h-9"><th class="px-space-3 text-table-header uppercase text-muted">Name</th><th class="px-space-3 text-table-header uppercase text-muted">Phone</th><th class="px-space-3 text-table-header uppercase text-muted">Branch</th><th class="px-space-3 text-table-header uppercase text-muted text-right">Orders</th><th class="px-space-3 text-table-header uppercase text-muted text-right">Total spent</th><th class="px-space-3 text-table-header uppercase text-muted">Segment</th></tr></thead>
+          <tbody class="divide-y divide-border text-table">
+            <tr class="h-11"><td class="px-space-3 font-medium text-primary-hover">Mona Gamal</td><td class="px-space-3 font-mono text-mono">0100 245 8812</td><td class="px-space-3">Beni Suef</td><td class="px-space-3 text-right tabular-nums">4</td><td class="px-space-3 text-right tabular-nums">EGP 94,300</td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-primary-soft text-primary-hover text-chip inline-flex items-center">VIP</span></td></tr>
+            <tr class="h-11"><td class="px-space-3 font-medium text-primary-hover">Dina Walid</td><td class="px-space-3 font-mono text-mono">0102 311 4490</td><td class="px-space-3">Minya</td><td class="px-space-3 text-right tabular-nums">3</td><td class="px-space-3 text-right tabular-nums">EGP 48,700</td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">Regular</span></td></tr>
+            <tr class="h-11"><td class="px-space-3 font-medium text-primary-hover">Hossam Adel</td><td class="px-space-3 font-mono text-mono">0111 902 3345</td><td class="px-space-3">Beni Suef</td><td class="px-space-3 text-right tabular-nums">2</td><td class="px-space-3 text-right tabular-nums">EGP 13,190</td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-surface-2 text-ink-2 text-chip inline-flex items-center">Regular</span></td></tr>
+            <tr class="h-11"><td class="px-space-3 font-medium text-primary-hover">Youssef Tamer</td><td class="px-space-3 font-mono text-mono">0128 771 6032</td><td class="px-space-3">Beni Suef</td><td class="px-space-3 text-right tabular-nums">5</td><td class="px-space-3 text-right tabular-nums">EGP 118,400</td><td class="px-space-3"><span class="h-6 px-space-2 rounded-full bg-primary-soft text-primary-hover text-chip inline-flex items-center">VIP</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

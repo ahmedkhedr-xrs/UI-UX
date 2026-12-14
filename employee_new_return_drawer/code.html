@@ -1,0 +1,139 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee · New return drawer — Smart ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'bg': '#F6F8FA',
+        'surface': '#FFFFFF',
+        'surface-2': '#F1F4F7',
+        'border': '#DDE3EA',
+        'border-strong': '#C5CED8',
+        'ink': '#1B2430',
+        'ink-2': '#3A4756',
+        'muted': '#657383',
+        'faint': '#8A97A6',
+        'primary': '#0E8FA3',
+        'primary-hover': '#0B788A',
+        'primary-soft': '#E3F4F7',
+        'navy': '#0B2545',
+        'navy-2': '#13315C',
+        'sidebar-text': '#A9C3D8',
+        'super-admin-soft': '#E4EAF3',
+        'ai': '#4A58A8',
+        'ai-soft': '#F1F2FB',
+        'success': '#1A7C53',
+        'success-soft': '#E6F5EE',
+        'warning': '#B4531A',
+        'warning-soft': '#FDF1E7',
+        'danger': '#B42318',
+        'danger-soft': '#FEECEA',
+        'info': '#1F5FBF',
+        'info-soft': '#E8F0FC',
+      },
+      borderRadius: {
+        'control': '6px',
+        'DEFAULT': '6px',
+        'card': '10px',
+        'full': '9999px',
+      },
+      spacing: {
+        'space-1': '4px',
+        'space-2': '8px',
+        'space-3': '12px',
+        'space-4': '16px',
+        'space-5': '20px',
+        'space-6': '24px',
+        'space-8': '32px',
+        'space-10': '40px',
+      },
+      fontFamily: {
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'table': ['"Inter"', 'sans-serif'],
+        'caption': ['"Inter"', 'sans-serif'],
+        'kpi': ['"Inter"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+        'chip': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'page-title': ['22px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'section-title': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'card-title': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'body': ['14px', { lineHeight: '20px', fontWeight: '400' }],
+        'body-strong': ['14px', { lineHeight: '20px', fontWeight: '500' }],
+        'table': ['13px', { lineHeight: '20px', fontWeight: '400' }],
+        'table-header': ['11px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'caption': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'kpi-value': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'mono': ['12px', { lineHeight: '16px', fontWeight: '400' }],
+        'chip': ['11px', { lineHeight: '16px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; font-size: 18px; }</style>
+</head>
+<body class="bg-bg text-ink font-body min-h-[1024px] flex relative" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <aside class="w-[248px] shrink-0 bg-navy text-sidebar-text min-h-[1024px] p-space-4 flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <div class="text-card-title text-surface">ElectroMart</div>
+    <div class="text-caption text-sidebar-text">Ali Hamdy · Employee</div>
+  </aside>
+  <div class="flex-1 min-w-0 bg-bg p-space-6">
+    <h1 class="text-page-title text-ink">Returns</h1>
+    <p class="text-caption text-ink">Return requests for Beni Suef.</p>
+  </div>
+
+  <div class="fixed inset-0 bg-ink/35 z-10"></div>
+
+  <section aria-label="New return" class="fixed top-0 right-0 bottom-0 w-[480px] bg-surface border-l border-border z-20 flex flex-col justify-between shadow-2xl">
+    <header class="px-space-5 py-space-4 border-b border-border flex items-center justify-between">
+      <div>
+        <h2 class="text-card-title text-ink">New return request</h2>
+        <p class="text-caption text-muted">Requires Manager or Admin approval.</p>
+      </div>
+      <button type="button" aria-label="Close drawer" class="w-8 h-8 rounded-control hover:bg-surface-2 text-muted flex items-center justify-center"><span class="material-symbols-outlined">close</span></button>
+    </header>
+
+    <form class="flex-1 p-space-5 flex flex-col gap-space-4 overflow-y-auto" onsubmit="return false;">
+      <label class="flex flex-col gap-space-1"><span class="text-caption font-medium text-ink-2">Order</span><select class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink font-mono"><option>ORD-2029 · Karim Fouad</option></select></label>
+      <label class="flex flex-col gap-space-1"><span class="text-caption font-medium text-ink-2">Items</span><input type="text" value="iPhone 15 case + Anker 65W charger" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"></label>
+      <label class="flex flex-col gap-space-1"><span class="text-caption font-medium text-ink-2">Reason</span><select class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"><option>Defective</option><option>Wrong item</option><option>Changed mind</option></select></label>
+      <label class="flex flex-col gap-space-1"><span class="text-caption font-medium text-ink-2">Refund amount (EGP)</span><input type="number" value="1150" class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink tabular-nums"></label>
+      <label class="flex flex-col gap-space-1"><span class="text-caption font-medium text-ink-2">Stock outcome</span><select class="h-9 px-space-3 rounded-control border border-border-strong bg-surface text-body text-ink"><option>Scrap</option><option>Back to stock</option></select></label>
+      <div class="rounded-control bg-warning-soft border border-border p-space-3 text-caption text-warning">Submitted returns stay in &#34;Requested&#34; until reviewed by a Manager or Admin.</div>
+    </form>
+
+    <footer class="px-space-5 py-space-4 border-t border-border flex items-center justify-end gap-space-2">
+      <button type="button" class="h-9 px-space-4 rounded-control bg-surface border border-border-strong text-ink text-body-strong">Cancel</button>
+      <button type="button" class="h-9 px-space-4 rounded-control bg-primary-hover hover:bg-navy text-surface text-body-strong">Submit return request</button>
+    </footer>
+  </section>
+
+
+</body></html>
